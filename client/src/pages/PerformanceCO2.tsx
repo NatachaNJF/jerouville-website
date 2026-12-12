@@ -17,7 +17,7 @@ export default function PerformanceCO2() {
               Notre échelle de performance CO2
             </h1>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-full">
-              Jérouville SA s'engage dans une démarche de réduction de son empreinte carbone. En cours de certification échelon 2.
+              Jérouville SA s'engage dans une démarche de réduction de son empreinte carbone. Certification échelon 2.
             </p>
           </div>
         </div>
@@ -58,14 +58,14 @@ export default function PerformanceCO2() {
           <Card className="rounded-3xl bg-gradient-to-br from-primary/10 to-accent/20 border-primary/20 mb-16">
             <CardContent className="p-12 md:p-16">
               <h2 className="font-heading text-4xl font-semibold text-foreground mb-8">
-                En cours d'obtention
+                Obtention
               </h2>
               <div className="space-y-6 text-lg text-foreground leading-relaxed">
                 <p>
-                  Nous sommes actuellement en cours de certification pour l'Échelon 2 de l'Échelle de Performance CO2. Cet échelon valide non seulement nos efforts pour réduire nos propres émissions (scopes 1 et 2), mais aussi notre engagement à collaborer avec nos partenaires pour réduire l'empreinte carbone de l'ensemble de notre chaîne de valeur (scope 3).
+                  Nous avons obtenu la certification pour l'Échelon 2 de l'Échelle de Performance CO2. Cet échelon valide non seulement nos efforts pour réduire nos propres émissions (scopes 1 et 2), mais aussi notre engagement à collaborer avec nos partenaires pour réduire l'empreinte carbone de l'ensemble de notre chaîne de valeur (scope 3).
                 </p>
                 <p>
-                  Notre audit de certification est prévu pour juin 2026. Cette démarche s'inscrit dans notre vision d'une entreprise de construction responsable, capable de concilier excellence technique et respect de l'environnement.
+                  Le certificat a été délivré par COPRO asbl le 5 novembre 2026 et est valable jusqu'au 5 novembre 2029.
                 </p>
               </div>
             </CardContent>
