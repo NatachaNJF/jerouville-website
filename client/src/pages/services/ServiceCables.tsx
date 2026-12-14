@@ -107,49 +107,6 @@ export default function ServiceCables() {
               </ul>
             </div>
 
-            {/* Gallery */}
-            <div>
-              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                Nos réalisations
-              </h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                <img
-                  src="https://private-us-east-1.manuscdn.com/sessionFile/ltJtUvczcY3Wqb4KhxLfLX/sandbox/cables-1.jpg"
-                  alt="Pose de câbles électriques et eau sous voirie"
-                  className="w-full rounded-2xl object-cover h-64"
-                />
-                <img
-                  src="https://private-us-east-1.manuscdn.com/sessionFile/ltJtUvczcY3Wqb4KhxLfLX/sandbox/cables-2.jpg"
-                  alt="Tranchée avec câble jaune en tunnel"
-                  className="w-full rounded-2xl object-cover h-64"
-                />
-                <img
-                  src="https://private-us-east-1.manuscdn.com/sessionFile/ltJtUvczcY3Wqb4KhxLfLX/sandbox/cables-3.jpg"
-                  alt="Pose de câbles avec excavatrice"
-                  className="w-full rounded-2xl object-cover h-64"
-                />
-                <img
-                  src="https://private-us-east-1.manuscdn.com/sessionFile/ltJtUvczcY3Wqb4KhxLfLX/sandbox/cables-4.jpg"
-                  alt="Tranchée de câbles avec équipe Jérouville"
-                  className="w-full rounded-2xl object-cover h-64"
-                />
-                <img
-                  src="https://private-us-east-1.manuscdn.com/sessionFile/ltJtUvczcY3Wqb4KhxLfLX/sandbox/cables-5.jpg"
-                  alt="Excavatrice en tunnel pour pose de câbles"
-                  className="w-full rounded-2xl object-cover h-64"
-                />
-                <img
-                  src="https://private-us-east-1.manuscdn.com/sessionFile/ltJtUvczcY3Wqb4KhxLfLX/sandbox/cables-6.jpg"
-                  alt="Câble jaune dans tunnel avec équipe"
-                  className="w-full rounded-2xl object-cover h-64"
-                />
-                <img
-                  src="https://private-us-east-1.manuscdn.com/sessionFile/ltJtUvczcY3Wqb4KhxLfLX/sandbox/cables-7.jpg"
-                  alt="Inspection de tranchée de câbles"
-                  className="w-full rounded-2xl object-cover h-64"
-                />
-              </div>
-            </div>
 
             {/* CTA */}
             <div className="pt-8">
