@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Leaf, TrendingUp, Target, BarChart3 } from "lucide-react";
+import { ArrowRight, Leaf, TrendingUp, Target, BarChart3, Trophy } from "lucide-react";
 
 export default function PerformanceCO2() {
   return (
@@ -57,9 +57,12 @@ export default function PerformanceCO2() {
 
           <Card className="rounded-3xl bg-gradient-to-br from-primary/10 to-accent/20 border-primary/20 mb-16">
             <CardContent className="p-12 md:p-16">
-              <h2 className="font-heading text-4xl font-semibold text-foreground mb-8">
-                Obtention de la certification
-              </h2>
+              <div className="flex items-center gap-4 mb-8">
+                <Trophy size={44} className="text-amber-500 flex-shrink-0" aria-hidden="true" />
+                <h2 className="font-heading text-4xl font-semibold text-foreground">
+                  Obtention de la certification
+                </h2>
+              </div>
               <div className="space-y-6 text-lg text-foreground leading-relaxed">
                 <p>
                   Jérouville SA a obtenu la certification à l’échelon 2 de l’Échelle de Performance CO₂, selon le Manuel 4.0 (certificat n° 107-CO2-0251/9102-01, délivré le 5 novembre 2026 par COPRO asbl, valable jusqu’au 5 novembre 2029).
@@ -68,6 +71,29 @@ export default function PerformanceCO2() {
                   Cette démarche couvre nos émissions directes et indirectes — scopes 1, 2 et 3 — ainsi que notre capacité à réduire notre empreinte carbone et à collaborer avec les acteurs de notre chaîne de valeur.
                 </p>
               </div>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-3xl mb-16">
+            <CardContent className="p-12 md:p-16 text-center">
+              <a href="/certificat-co2-echelon-2.pdf" target="_blank" rel="noopener noreferrer" className="block max-w-xl mx-auto mb-8">
+                <img
+                  src="/certificat-co2-page-1.jpg"
+                  alt="Certificat sur l’Échelle de Performance CO₂ échelon 2 n° 107-CO2-0251/9102-01"
+                  width={1241}
+                  height={1754}
+                  loading="lazy"
+                  className="w-full h-auto rounded-2xl border border-primary/20 shadow-md"
+                />
+              </a>
+              <a href="/certificat-co2-echelon-2.pdf" target="_blank" rel="noopener noreferrer">
+                <Button className="rounded-xl">Consulter le certificat (PDF)</Button>
+              </a>
+              <p className="text-muted-foreground mt-6">
+                La publication et la validité de ce certificat peuvent être vérifiées sur le site de{" "}
+                <a href="https://www.skao.nl" target="_blank" rel="noopener noreferrer" className="underline">SKAO</a> ou de{" "}
+                <a href="https://www.copro.eu" target="_blank" rel="noopener noreferrer" className="underline">COPRO</a>.
+              </p>
             </CardContent>
           </Card>
 
@@ -269,32 +295,6 @@ export default function PerformanceCO2() {
                   </div>
                 </div>
               </div>
-            </CardContent>
-          </Card>
-
-          <Card className="rounded-3xl mb-16">
-            <CardContent className="p-12 md:p-16 text-center">
-              <h2 className="font-heading text-4xl font-semibold text-foreground mb-8">
-                Certification et informations officielles
-              </h2>
-              <a href="/certificat-co2-echelon-2.pdf" target="_blank" rel="noopener noreferrer" className="block max-w-xl mx-auto mb-8">
-                <img
-                  src="/certificat-co2-page-1.jpg"
-                  alt="Certificat sur l’Échelle de Performance CO₂ échelon 2 n° 107-CO2-0251/9102-01"
-                  width={1241}
-                  height={1754}
-                  loading="lazy"
-                  className="w-full h-auto rounded-2xl border border-primary/20 shadow-md"
-                />
-              </a>
-              <a href="/certificat-co2-echelon-2.pdf" target="_blank" rel="noopener noreferrer">
-                <Button className="rounded-xl">Consulter le certificat (PDF)</Button>
-              </a>
-              <p className="text-muted-foreground mt-6">
-                La publication et la validité de ce certificat peuvent être vérifiées sur le site de{" "}
-                <a href="https://www.skao.nl" target="_blank" rel="noopener noreferrer" className="underline">SKAO</a> ou de{" "}
-                <a href="https://www.copro.eu" target="_blank" rel="noopener noreferrer" className="underline">COPRO</a>.
-              </p>
             </CardContent>
           </Card>
 
